@@ -10,8 +10,8 @@ export const AlertHits = () => {
         </h1>
 
         <p className="mt-5 max-w-xl text-lg">
-          Vídeos reais de pessoas que caíram em golpes. Veja como os criminosos
-          agem e proteja sua família.
+          Alertas sobre golpes comuns. Veja como os criminosos agem e proteja
+          sua família.
         </p>
 
         <ButtonLink href={APP_ROUTE.FRAUDS.ROOT()} className="mt-8">
