@@ -18,7 +18,7 @@ const { NEXT_PUBLIC_ADSENSE_SLOT } = SERVER_ENVIRONMENT;
 export const metadata: Metadata = {
   title: "Golpes sofridos",
   description:
-    "Relatos em vídeo de golpes reais: PIX, WhatsApp, falsa central, boletos e mais. Aprenda a reconhecer cada um.",
+    "Alertas sobre golpes comuns: PIX, WhatsApp, falsa central, boletos e mais. Aprenda a reconhecer cada um.",
   alternates: { canonical: APP_ROUTE.FRAUDS.ROOT() },
 };
 
@@ -49,8 +49,8 @@ export default async function PublicFrauds({
       <WrapperFraudsFormSearch page="public-frauds" />
 
       <p className="mt-3 max-w-2xl text-lg">
-        Cada vídeo mostra um golpe que realmente aconteceu. Compartilhe com quem
-        você quer proteger.
+        Alertas sobre golpes comuns: entenda como os criminosos agem e
+        compartilhe com quem você quer proteger.
       </p>
 
       <ul className="mt-8 grid gap-4 md:grid-cols-3">

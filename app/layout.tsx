@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: `${APP_INFO.name} | %s`,
   },
   description:
-    "Vídeos reais de golpes sofridos por pessoas comuns. Entenda como os criminosos agem e proteja você e sua família.",
+    "Alertas sobre golpes comuns. Entenda como os criminosos agem e proteja você e sua família.",
   openGraph: { type: "website", locale: "pt_BR", siteName: APP_INFO.name },
   other: { "google-adsense-account": NEXT_PUBLIC_ADSENSE_CLIENT },
 };
